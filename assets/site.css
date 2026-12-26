@@ -43,7 +43,7 @@ th, td { border-bottom: 1px solid var(--line); padding: 5px 8px; text-align: lef
 th { color: var(--muted); font-weight: 600; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 tr.flag td { background: var(--note-bg); }
-.tag { display: inline-block; font-size: 0.72rem; border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; color: var(--muted); }
+.tag { display: inline-block; font-size: 12px; border: 1px solid var(--line); border-radius: 999px; padding: 0 7px; color: var(--muted); }
 .st-stayed { color: var(--muted); }
 .st-joined_new_member, .st-joined_from_house { color: var(--d); }
 .st-left_still_in_house, .st-left_house { color: var(--r); }
@@ -68,3 +68,9 @@ footer { margin-top: 56px; color: var(--muted); font-size: 0.82rem; border-top: 
 .nom-tip { position: fixed; z-index: 10; max-width: 280px; background: var(--card); color: var(--fg); border: 1px solid var(--line);
   border-radius: 8px; padding: 8px 10px; font-size: 0.82rem; line-height: 1.5; box-shadow: 0 4px 14px rgba(0,0,0,0.12); pointer-events: none; }
 .controls button { font: inherit; font-size: 0.88rem; padding: 3px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--fg); cursor: pointer; }
+
+/* 허브로 돌아가는 줄과 기준일. 정본은 projects/US_Congress/site_common/u-common.css 1번과 2번 */
+.u-hub { font-size: 13px; line-height: 1.4; padding: 5px 16px; background: var(--note-bg); color: var(--muted); }
+.u-hub a { color: inherit; text-decoration: none; } .u-hub a:hover { text-decoration: underline; }
+.u-hub > * { display: block; max-width: 948px; margin: 0 auto; }
+.u-asof { font-size: 15px; color: var(--muted); margin: 0 0 12px; } .u-asof b { color: var(--fg); }
